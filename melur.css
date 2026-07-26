@@ -1,0 +1,203 @@
+/* Reset CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background-color: #ffffff;
+  color: #2c2c2c;
+  line-height: 1.6;
+}
+
+/* 1. Top Header (Full-width, latar belakang krim lembut) */
+.top-header {
+  width: 100%;
+  background-color: #fdfbe8;
+  padding: 15px 40px;
+}
+
+.logo-title {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.8rem;
+  color: #b03a5b;
+  font-weight: normal;
+  line-height: 1;
+}
+
+.logo-subtitle {
+    font-size: 0.72rem;
+    color: #b04b4b;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* 2. Banner Section (Full-width) */
+.banner-container {
+  width: 100%;
+  max-height: 350px;
+  overflow: hidden;
+}
+
+.banner-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 3. Main Wrapper (Mengekalkan kandungan di tengah skrin) */
+.main-wrapper {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 25px 20px;
+}
+
+/* 4. Navigation Links */
+.nav-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.nav-links a {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.1rem;
+  color: #4a4a4a;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  color: #e35286;
+}
+
+/* 5. Main Content Layout (Grid 2 Kolum) */
+.content-container {
+  display: flex;
+  gap: 45px;
+  align-items: flex-start;
+}
+
+.main-text {
+  flex: 2;
+}
+  .page-main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+.divider {
+  border: none;
+  border-top: 1px solid #c8c8c8;
+  margin: 4px 0 15px 0;
+  width: 100%;
+}
+
+.sub-title-pink{
+    font-family: Georgia;
+    font-size: 20px; /* Saiz lebih kecil */
+    font-weight: 700;
+    color: #e91e63;
+    margin-bottom: 15px;
+}
+
+.main-text p {
+  font-size: 0.95rem;
+  text-align: justify;
+  margin-bottom: 20px;
+  color: #222222;
+}
+
+.highlight {
+  color: #d14975;
+}
+
+.jawi {
+  font-family: 'Traditional Arabic', 'Scheherazade New', serif;
+  font-size: 1.1rem;
+}
+
+/* 6. Sidebar Card Right */
+.sidebar-info {
+  width: 280px;
+    min-width: 280px;
+    background-color:#eae7dc; /* Latar Oren/Peach Soft mengikut Canva */
+    border-radius: 25px;
+    padding: 25px 20px 30px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    margin-left: 20px;
+}
+
+.image-box {
+  width: 155px;
+    height: 155px;
+    background-color: #ffffff;
+    border: 4px solid #a8b0b8;
+    border-radius: 35px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    margin-bottom: 18px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.info-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.taxonomy-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.taxonomy-table td {
+  padding: 3px 0;
+  font-size: 0.95rem;
+}
+
+.tax-label {
+  font-weight: bold;
+  color: #d14975;
+  width: 38%;
+}
+
+.tax-val {
+  color: #222222;
+}
+
+/* Responsive Support */
+@media (max-width: 768px) {
+  .content-container {
+    flex-direction: column;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}

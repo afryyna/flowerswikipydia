@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Section Kandungan Slider</title>
+  
+  <!-- Font Google (Cursive & Serif) untuk menyamai design -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="kandungan.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <div class="logo-container">
+            <h1 class="logo-title">Wikipedia</h1>
+            <span class="logo-subtitle">Ensiklopedia bebas</span>
+        </div>
+        
+    </header>
+
+    <div class="hero-banner">
+        <img src="banner kandungan 3.jpg" alt="Banner Bunga">
+    </div>
+
+    
+    <main class="kandungan-wrapper">
+
+        <div class="quote-text quote-top">
+            "Setiap bunga mekar pada waktunya sendiri, membawa keindahan dengan caranya yang unik"
+        </div>
+
+        <!-- Section Slider Kandungan -->
+  <section class="slider-section">
+    
+    <!-- Butang Kiri -->
+    <button class="nav-btn prev-btn" id="prevBtn" aria-label="Previous">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" />
+      </svg>
+    </button>
+
+    <!-- Kontena Slider -->
+    <div class="slider-container">
+      <div class="slider-wrapper" id="sliderWrapper">
+        
+        <!-- Slide 1 -->
+        <a href="kandungan.html" class="slide-card">
+          <span>Kandungan</span>
+        </a>
+
+        <!-- Slide 2 -->
+        <a href="index.html" class="slide-card">
+          <span>Permulaan</span>
+        </a>
+
+        <!-- Slide 3 -->
+        <a href="anatomi.html" class="slide-card">
+          <span>Anatomi</span>
+        </a>
+
+        <!-- Slide 4 -->
+        <a href="jenis bunga.html" class="slide-card">
+          <span>Jenis Bunga</span>
+        </a>
+
+        <!-- Slide 5 -->
+        <a href="fungsi.html" class="slide-card">
+          <span>Fungsi</span>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- Butang Kanan -->
+    <button class="nav-btn next-btn" id="nextBtn" aria-label="Next">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+      </svg>
+    </button>
+
+  </section>
+
+
+        <div class="quote-text quote-bottom">
+            "Kecantikan bunga bukan terletak pada warnanya sahaja, tetapi pada ketenangannya ketika mekar "
+        </div>
+
+    </main>
+
+    <script src=kandungan.js></script>
+</body>
+</html>

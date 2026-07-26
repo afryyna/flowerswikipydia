@@ -1,0 +1,182 @@
+/* ==========================================
+   1. TETAPAN ASAS (RESET)
+   ========================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ==========================================
+   2. HEADER ATAS (KRIM LEMBUT)
+   ========================================== */
+.top-header {
+    background-color: #fffde8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 35px;
+    width: 100%;
+}
+
+.logo-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    color: #a84252;
+    font-weight: normal;
+    line-height: 0.9;
+}
+
+.logo-subtitle {
+    font-size: 0.72rem;
+    color: #b04b4b;
+    font-weight:normal;
+    letter-spacing: 0.5px;
+    margin-top: 3px;
+    display: block;
+    text-align: center ;
+    letter-spacing: 0.5px; 
+    text-transform: none;
+}
+
+.search-box {
+    width: 320px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 6px 16px;
+    border: 1px solid #c8c8c8;
+    border-radius: 20px;
+    background-color: #ffffff;
+    font-size: 13px;
+    outline: none;
+}
+
+.menu-icon {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.menu-icon span {
+    width: 22px;
+    height: 2px;
+    background-color: #555555;
+    border-radius: 2px;
+}
+
+/* ==========================================
+   3. BANNER CORAK PASTEL ATAS
+   ========================================== */
+.hero-banner {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+}
+
+.hero-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ==========================================
+   4. MENU NAVIGASI (FONT KALIGRAFI)
+   ========================================== */
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 25px 0;
+    background-color: #ffffff;
+}
+
+.navbar a {
+    font-family: 'Great Vibes', cursive;
+    font-size: 34px;
+    text-decoration: none;
+    color: #333333;
+}
+
+.navbar a.active {
+    color: #e83e8c; /* Red-pink pilihan */
+}
+
+/* ==========================================
+   5. GRID KAD SELEKSI JENIS BUNGA
+   ========================================== */
+.flower-selection-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px 60px 20px;
+    flex: 1;
+}
+
+/* Susunan Grid 2 Lajur */
+.flower-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 lajur bersebelahan */
+    gap: 35px 45px;                       /* Jarak antara kad */
+    max-width: 480px;
+    width: 100%;
+}
+
+/* Gaya Bingkai Kad Bunga */
+.flower-card {
+    width: 180px;
+    height: 180px;
+    background-color: #ffffff;
+    /* Lengkungan khas bingkai kelabu seperti dalam gambar */
+    border: 5px solid #b5b5b5; 
+    border-radius: 35px 35px 35px 0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    text-decoration: none;
+}
+
+/* Kesan Hover Apabila Tetikus Disentuh pada Kad */
+.flower-card:hover {
+    transform: translateY(-5px) scale(1.03);
+    border-color: #e83e8c; /* Bertukar warna pink bila disentuh */
+    box-shadow: 0 10px 20px rgba(232, 62, 140, 0.2);
+}
+
+.flower-card img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* ==========================================
+   6. HIASAN FOOTER BUNGA BAWAH
+   ========================================== */
+.footer-decoration {
+    width: 100%;
+    height: 180px;
+    background-image: url('URL_GAMBAR_HIASAN_BUNGA_FOOTER.png');
+    background-repeat: repeat-x;
+    background-position: bottom center;
+    background-size: contain;
+    margin-top: auto;
+}

@@ -1,0 +1,343 @@
+/* --- Kemasan Asas --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Tetapan Asas Halaman */
+body {
+    font-family: 'Inter', sans-serif;
+    color: #333333;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigasi Atas */
+header.wiki-header {
+    background-color: #fffde7; /* Latar krim lembut mengikut imej rujukan */
+    padding: 10px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f2e8c9;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.logo-area {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.3rem;
+    color: #b04b4b; /* Warna font Wikipedia pink kecoklatan */
+    line-height: 0.9;
+}
+
+.logo-subtitle {
+    font-size: 0.72rem;
+    color: #b04b4b;
+    font-weight:normal;
+    letter-spacing: 0.5px;
+    margin-top: 3px;
+    display: block;
+    text-align: center ;
+    letter-spacing: 0.5px; 
+    text-transform: none;
+}
+.navbar a.active {
+    color: #e83e8c; /* Warna merah jambu pilihan */
+}
+
+/* Susunan Kandungan Utama */
+.content-container {
+    display: flex;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+.text-section {
+    flex: 1;
+}
+
+/* 1. Tukar font "Jenis Bunga" kepada font navigasi */
+.main-title {
+    font-family: 'Great Vibes', cursive; /* Font sama seperti navigasi */
+    font-size: 48px;                     /* Saiz disesuaikan agar jelas */
+    font-weight: normal;
+    color: #2b2b2b;
+    margin: 0 0 10px 0;
+}
+
+/* 2. Kecilkan saiz font "Bunga Raya" */
+.sub-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 18px; /* Saiz lebih kecil berbanding sebelum ini (kebiasaannya 24px-28px) */
+    font-weight: 700;
+    color: #2b2b2b;
+    margin: 0 0 15px 0;
+}
+
+/* Gaya Perenggan Teks */
+.text-section p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555555;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* Bahagian Imej */
+.image-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.image-section img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* --- Header Wikipedia --- */
+header {
+    background-color: #fffde7;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-area { display: flex; flex-direction: column; }
+.logo-title { font-family: 'Great Vibes', cursive; font-size: 2.5rem; color: #b04b4b; line-height: 0.9; }
+.logo-subtitle { font-size: 0.72rem; color: #b04b4b; font-weight: 600; letter-spacing: 0.5px; margin-top: -5px; }
+
+.search-container { flex-grow: 0.4; max-width: 400px; }
+.search-box { width: 100%; padding: 8px 15px 8px 35px; border: 1px solid #ccc; border-radius: 20px; outline: none; }
+.menu-toggle { font-size: 1.5rem; cursor: pointer; color: #666; }
+
+/* --- Banner Top --- */
+.hero-banner {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+    display: block;
+}
+
+.hero-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* --- Navigasi Kandungan --- */
+.nav-topics {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px 10px;
+    background-color: #ffffff;
+}
+
+.nav-topics a {
+    text-decoration: none;
+   font-family: 'Great Vibes', cursive;
+    font-size: 2.2rem;
+    color: #333333;
+    transition: color 0.3s;
+}
+
+.nav-topics a.active {
+    color: #e91e63; /* Pink bagi menu Jenis Bunga */
+}
+
+.nav-topics a:hover {
+    color: #e91e63;
+}
+
+/* Bekas Utama Flexbox (Bahagian Teks & Gambar) */
+.content-wrapper {
+    display: flex;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+/* Bahagian Teks Kiri */
+.text-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    padding-right: 20px;
+}
+
+/* Tajuk "Jenis Bunga" */
+.page-main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+
+/* Gaya Garisan <hr class="divider-line"> */
+.divider-line {
+    border: none;
+    border-top: 1.5px solid #b1b1b1; /* Garisan kelabu yang kemas */
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+/* Tajuk "Bunga Raya" */
+.sub-title {
+  color: #e91e63; /* Warna merah jambu mengikut tema */
+  margin-top: 0;
+  margin-bottom: 15px;
+  padding-left: 0;
+}
+
+/* Perenggan Artikel */
+.wiki-text p {
+  text-align: justify; /* Supaya tepi kiri dan kanan perenggan nampak kemas */
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.left-content,
+.title-line {
+  margin-left: 25px; /* Menolak kedua-dua element ke kanan */
+}
+/* --- Kad Pengelasan Saintifik (Warna Soft Pink) --- */
+aside.taxonomy-card {
+    background-color: #fce4ec; /* Warna pink lembut / Soft Pink mengikut imej */
+    border-radius: 25px;       /* Lengkungan bulat yang cantik */
+    padding: 25px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 270px;
+    box-sizing: border-box;
+}
+
+/* Bingkai Bulat Gambar Bunga Dalam Kad */
+/* Kotak Gambar Bunga */
+.taxonomy-img-box {
+    width: 160px;             /* Dibesarkan daripada saiz asal (contoh: 100px/120px) */
+    height: 160px;            /* Dibesarkan mengikut lebar */
+    background-color: #ffffff;
+    border: 4px solid #b1b1b1; /* Bingkai kelabu */
+    border-radius: 25px;      /* Lengkungan sudut kotak */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;             /* Padding dikecilkan supaya gambar lebih memenuhi ruang */
+    margin: 0 auto 15px auto; /* Kedudukan di tengah-tengah */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05); /* Bayangan lembut */
+}
+
+/* Memastikan Gambar Bunga di dalam Kotak Mengembang Maksimum */
+.taxonomy-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;      /* Gambar tidak akan terkeperosok/terpotong */
+}
+
+.taxonomy-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.article-container {
+  display: flex;
+  justify-content: space-between; /* Tolak kotak pink terus ke hujung kanan */
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.pink-card {
+  width: 280px; /* Saiz lebar tetap untuk kad */
+  flex-shrink: 0; /* Supaya saiz kad tidak terpenyet jika skrin mengecil */
+  background-color: #fce8ed;
+  border-radius: 20px;
+  padding: 24px 20px;
+}
+
+/* Senarai Data Alignment */
+.taxonomy-list {
+    width: 100%;
+    font-size: 0.92rem;
+}
+
+.tax-row {
+    display: flex;
+    margin-bottom: 6px;
+    align-items: baseline;
+}
+
+.tax-label {
+    width: 45%;
+    font-weight: 800;
+    color: #d81b60; /* Warna Merah / Pink Terang untuk perkataan Domain, Alam, Order, dll */
+}
+
+.tax-value {
+    width: 55%;
+    color: #222222;
+    font-weight: 500;
+}
+
+.klad-row {
+    align-items: flex-start;
+}
+
+.klad-list {
+    margin: 0;
+    padding-left: 18px;
+    color: #222222;
+}
+
+.klad-list li {
+    margin-bottom: 4px;
+}
+
+/* --- Hiasan Bunga Bawah --- */
+.bottom-flower-decoration {
+    width: 100%;
+    max-height: 250px;
+    margin-top: 40px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+}
+
+.bottom-flower-decoration img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    object-position: bottom;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .main-container { grid-template-columns: 1fr; }
+    .nav-topics { gap: 15px; }
+    .nav-topics a { font-size: 1.6rem; }
+    aside.taxonomy-card { margin: 0 auto; }
+}

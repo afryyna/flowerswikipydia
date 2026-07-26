@@ -1,0 +1,247 @@
+/* ==========================================
+   1. TETAPAN ASAS (RESET)
+   ========================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    color: #222222;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   2. HEADER ATAS WIKIPEDIA
+   ========================================== */
+.top-header {
+    background-color: #fffde7;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f2e8c9;
+    width: 100%;
+}
+
+.logo-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.3rem;
+    color: #a84252;
+    font-weight: normal;
+    line-height: 0.9;
+    justify-content: center;
+
+}
+
+.logo-subtitle {
+    font-size: 0.72rem;
+    color: #b04b4b;
+    font-weight:normal;
+    letter-spacing: 0.5px;
+    margin-top: 3px;
+    display: block;
+    text-align: center ;
+    letter-spacing: 0.5px; 
+    text-transform: none;
+}
+
+
+
+/* ==========================================
+   3. BANNER
+   ========================================== */
+.hero-banner {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+}
+
+.hero-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ==========================================
+   4. MENU NAVIGASI (FONT KALIGRAFI)
+   ========================================== */
+.navbar {
+     display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 20px 10px;
+    background-color: #ffffff;
+}
+
+.navbar a {
+    text-decoration: none;
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.2rem;
+    color: #333333;
+}
+
+.navbar a.active {
+    color: #e83e8c;
+}
+
+/* ==========================================
+   5. KANDUNGAN UTAMA (LAYOUT KIRI & KANAN)
+   ========================================== */
+.content-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; /* PENTING: Mengunci kad di atas supaya tidak meluncur */
+    max-width: 1000px;
+    margin: 20px auto 40px auto;
+    padding: 0 20px;
+    gap: 40px;
+}
+
+.text-section {
+    flex: 1; /* Mengambil baki ruang sebelah kiri */
+}
+
+.left-content {
+  width: 100%;             /* Mengambil ruang kolum kiri sepenuhnya */
+  max-width: 600px;        /* Hadkan lebar teks supaya pembacaan selesa */
+  margin-left: 0;          /* Rapat ke tepi kiri grid */
+  padding-right: 20px;              /* Bersihkan padding tidak berdekatan */
+  box-sizing: border-box;
+}
+
+/* Tajuk Utama "Jenis Bunga" */
+.page-main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+.divider-line {
+  width: 100%;             /* Melintang mengikut lebar kandungan kiri */
+  height: 1px;             /* Ketebalan garisan */
+  background-color: #d3d3d3; /* Warna garisan kelabu lembut */
+  border: none;
+  margin-top: 5px;         /* Jarak dari tajuk "Jenis Bunga" */
+  margin-bottom: 20px;
+}
+
+/* Sub-tajuk "Bunga Hydrangea" (Menggunakan Inter Bold, BUKAN Comic Sans) */
+.sub-title {
+    font-family: Georgia;
+    font-size: 20px; /* Saiz lebih kecil */
+    font-weight: 700;
+    color: #e91e63;
+    margin-bottom: 15px;
+}
+
+.wiki-text p {
+   font-family: 'Georgia', serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: #444444;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* ==========================================
+   6. KAD PENGELASAN SAINTIFIK (UNGU LEMBUT)
+   ========================================== */
+.taxonomy-card {
+    background-color: #aa7799; /* Warna pink lembut / Soft Pink mengikut imej */
+    border-radius: 25px;       /* Lengkungan bulat yang cantik */
+    padding: 25px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 270px;
+    box-sizing: border-box;
+}
+
+.taxonomy-img-box {
+    width: 160px;
+    height: 160px;
+    background-color: #ffffff;
+    border: 4px solid #885577;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    margin-bottom: 20px;
+}
+
+.taxonomy-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.taxonomy-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.taxonomy-table tr {
+    height: 32px;
+}
+
+.taxonomy-table td {
+    vertical-align: top;
+    font-size: 15px;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+.tax-label {
+    font-weight: 800;
+    color: #5a0323; /* Merah jambu pekat */
+    width: 38%;
+}
+
+.tax-value {
+    color: #111111;
+}
+
+.klad-list {
+    margin: 0;
+    padding-left: 18px;
+    list-style-type: disc;
+}
+
+.klad-list li {
+    color: #111111;
+    margin-bottom: 4px;
+}
+
+/* ==========================================
+   7. HIASAN FOOTER BUNGA BAWAH
+   ========================================== */
+.footer-decoration {
+    width: 100%;
+    height: 180px;
+    background-image: url('URL_GAMBAR_HIASAN_BUNGA_FOOTER.png');
+    background-repeat: repeat-x;
+    background-position: bottom center;
+    background-size: contain;
+    margin-top: 30px;
+}

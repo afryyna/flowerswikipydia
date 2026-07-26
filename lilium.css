@@ -1,0 +1,263 @@
+/* --- RESET ASAS --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: 'Lora', 'Georgia', serif;
+    color: #111111;
+    line-height: 1.6;
+}
+
+/* --- 1. HEADER WIKIPEDIA --- */
+header.wiki-header {
+    background-color: #fffde7;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f2e8c9;
+    width: 100%;
+}
+
+.logo-area {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.3rem;
+    color: #b04b4b;
+    line-height: 0.9;
+}
+
+.logo-subtitle {
+    font-size: 0.72rem;
+    color: #b04b4b;
+    font-weight:normal;
+    letter-spacing: 0.5px;
+    margin-top: 3px;
+    display: block;
+    text-align: center ;
+    letter-spacing: 0.5px; 
+    text-transform: none;
+}
+
+.search-container {
+    flex-grow: 0.4;
+    max-width: 380px;
+}
+
+.search-box {
+    width: 100%;
+    padding: 6px 18px;
+    border: 1px solid #dcdcdc;
+    border-radius: 20px;
+    outline: none;
+    font-size: 0.85rem;
+    background-color: #ffffff;
+}
+
+.menu-toggle {
+    font-size: 1.4rem;
+    cursor: pointer;
+    color: #555555;
+}
+
+/* --- 2. BANNER TOP --- */
+.hero-banner {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+    display: block;
+}
+
+.hero-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* --- 3. NAVIGASI TAJUK --- */
+.nav-topics {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px 10px;
+    background-color: #ffffff;
+}
+
+.nav-topics a {
+    text-decoration: none;
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.2rem;
+    color: #333333;
+}
+
+.nav-topics a.active {
+    color: #e91e63;
+}
+
+/* --- 4. SUSUN ATUR UTAMA (2 KOLUM) --- */
+.section-container {
+    max-width: 980px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.content-wrapper {
+    display: flex;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.left-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+/* Font Tajuk Berangkai Great Vibes */
+.page-main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+
+.title-line {
+    width: 100%;
+    height: 1px;
+    background-color: #d0d0d0;
+    margin-bottom: 15px;
+}
+
+.sub-title-pink {
+    font-family: Georgia;
+    font-size: 20px; /* Saiz lebih kecil */
+    font-weight: 700;
+    color: #e91e63;
+    margin-bottom: 15px;
+}
+
+.paragraph {
+    font-size: 0.95rem;
+    text-align: justify;
+    margin-bottom: 18px;
+    color: #111111;
+}
+
+/* --- KAD DUSTY ROSE / TERRACOTTA SOFT PENGELASAN SAINTIFIK --- */
+.rose-taxonomy-card {
+    width: 100px;
+    min-width: 270px;
+    background-color: #d89689; /* Warna Dusty Rose / Terracotta Soft mengikut Canva */
+    border-radius: 25px;
+    padding: 25px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    margin-left: 10px;
+}
+
+/* Frame Gambar Bulat Dikerat Tebal */
+.rose-taxonomy-card .card-img-box {
+    width: 160px;
+    height: 160px;
+    background-color: #ffffff;
+    border: 4px solid #a8b0b8;
+    border-radius: 25px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    margin: 0 auto 15px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.rose-taxonomy-card .card-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.rose-taxonomy-card .taxonomy-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.rose-taxonomy-card .taxonomy-info {
+    width: 100%;
+    font-size: 1.05rem;
+    font-family: 'Lora', 'Georgia', serif;
+}
+
+.rose-taxonomy-card .info-row {
+    display: flex;
+    margin-bottom: 8px;
+    align-items: baseline;
+}
+
+.rose-taxonomy-card .label {
+    width: 45%;
+    font-weight: 800;
+    color: #c2185b; /* Dark Pink Magenta Bold untuk Label */
+    font-size: 1.05rem;
+}
+
+.rose-taxonomy-card .value {
+    width: 55%;
+    color: #111111;
+}
+
+.rose-taxonomy-card .klad-section {
+    margin-top: 10px;
+}
+
+.rose-taxonomy-card .bullet-list {
+    margin: 5px 0 0 0;
+    padding-left: 28px;
+    color: #111111;
+    list-style-type: disc;
+}
+
+.rose-taxonomy-card .bullet-list li {
+    margin-bottom: 5px;
+    font-size: 1.02rem;
+}
+
+/* --- 5. HIASAN BUNGA BAWAH --- */
+.bottom-flower-decoration {
+    width: 100%;
+    max-height: 220px;
+    margin-top: 40px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+}
+
+.bottom-flower-decoration img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    object-position: bottom;
+}

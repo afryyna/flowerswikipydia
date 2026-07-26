@@ -1,0 +1,204 @@
+/* Reset Basic */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #333;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+/* --- Adjust Header Supaya Tiada Ruang Ekstra Di Bawah --- */
+header {
+    background-color: #fffde7;
+    padding: 15px 40px; /* Jika masih ada ruang, boleh tukar ke: padding: 15px 40px 0 40px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f0e6cc; /* Garisan bawah header */
+}
+
+/* --- Adjust Banner Supaya Rapat Ke Garisan Header --- */
+.hero-banner {
+    width: 100%;
+    height: 250px;       /* Laraskan ketinggian mengikut selera anda */
+    margin-top: 0;       /* Memastikan tiada jarak dari atas */
+    padding: 0;          /* Memastikan tiada padding */
+    overflow: hidden;
+    display: block;
+    clear: both;
+}
+
+.hero-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;      /* Sangat penting! Mengelakkan jurang piksel kecil di bawah imej */
+}
+
+.logo-area {
+    display: flex;
+    flex-direction: column;
+}
+.logo-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.5rem;
+    color: #b04b4b;
+    line-height: 1;
+}
+.logo-subtitle {
+    font-size: 0.85rem;
+    color: #b04b4b;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: -5px;
+}
+
+.hero-banner {
+    width: 100%;
+    height: 350px;          /* Ketinggian banner */
+    overflow: hidden;       /* Supaya gambar tidak terkeluar ruang */
+    display: block;
+    clear: both;            /* Menolak menu & teks turun ke bawah sepenuhnya */
+}
+
+.hero-banner img {
+    width: 100%;
+    height:100%;
+    object-fit: cover;      /* Memastikannya memanjang penuh satu skrin secara kemas */
+    object-position: center; /* Fokus di tengah gambar */
+    display: block;
+}
+
+/* Navigation Links Top */
+.nav-links {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-bottom: 35px;
+  padding: 10px 0;
+}
+
+.nav-links a {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.2rem;
+  color: #444444;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  color: #e35286; /* Highlight warna merah jambu */
+}
+
+/* Main Article Container */
+.article-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Article Title */
+.main-title {
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  font-weight: normal;
+  color: #000000;
+  margin-bottom: 5px;
+}
+
+.nav-topics {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px 10px;
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+}
+
+/* Navigation Links Top (Rapat & Center) */
+.nav-links {
+  display: flex;
+  justify-content: center; /* Kumpulkan menu ke tengah */
+  align-items: center;
+  gap: 35px;               /* Jarak antara setiap menu (boleh ubah angka ini mengikut kesesuaian) */
+  margin-bottom: 35px;
+  padding: 10px 0;
+}
+
+/* Wikipedia Action Bar / Tabs */
+.wiki-tabs {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #a2a9b1;
+  border-bottom: 1px solid #a2a9b1;
+  padding: 6px 0;
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+}
+
+.tabs-left, .tabs-right {
+  display: flex;
+  gap: 20px;
+}
+
+.wiki-tabs .tab {
+  text-decoration: none;
+  color: #202122;
+  font-weight: normal;
+  transition: color 0.2s;
+}
+
+.wiki-tabs .tab:hover {
+  color: #e35286;
+}
+
+/* Tagline */
+.tagline {
+  font-size: 0.85rem;
+  color: #54595d;
+  margin-bottom: 25px;
+}
+
+/* Article Text Paragraphs */
+.article-body p {
+  font-size: 1rem;
+  text-align: justify;
+  margin-bottom: 22px;
+  color: #202122;
+  line-height: 1.65;
+}
+
+/* Jawi Text Styling */
+.jawi {
+  font-family: 'Traditional Arabic', 'Scheherazade New', serif;
+  font-size: 1.15rem;
+  direction: rtl;
+  display: inline-block;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .nav-links a {
+    font-size: 1.8rem;
+  }
+
+  .wiki-tabs {
+    font-size: 0.85rem;
+  }
+}

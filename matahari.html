@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jenis Bunga - Bunga Matahari</title>
+     
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Sacramento&display=swap" rel="stylesheet">
+    
+    <!-- CSS DIGABUNGKAN TERUS DI SINI SUPAYA PASTI TERBACA -->
+    <style>
+        /* --- RESET & BASIC STYLES --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #ffffff;
+            font-family: 'Lora', 'Georgia', serif;
+            color: #111111;
+            line-height: 1.6;
+        }
+        /* --- BANNER BUNGA MATAHARI CORAK CANVA (BESAR & JELAS) --- */
+header.wiki-header {
+    background-color: #fffde7; /* Latar krim lembut mengikut imej rujukan */
+    padding: 10px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f2e8c9;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.logo-area {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.3rem;
+    color: #b04b4b; /* Warna font Wikipedia pink kecoklatan */
+    line-height: 0.9;
+}
+
+.logo-subtitle {
+    font-size: 0.72rem;
+    color: #b04b4b;
+    font-weight:normal;
+    letter-spacing: 0.5px;
+    margin-top: 3px;
+    display: block;
+    text-align: center ;
+    letter-spacing: 0.5px; 
+    text-transform: none;
+}
+
+/* Kotak Cari (Search Bar) */
+.search-container {
+    flex-grow: 0.4;
+    max-width: 380px;
+}
+
+.search-box {
+    width: 100%;
+    padding: 6px 18px;
+    border: 1px solid #dcdcdc;
+    border-radius: 20px;
+    outline: none;
+    font-size: 0.85rem;
+    background-color: #ffffff;
+    color: #666666;
+}
+
+.search-box::placeholder {
+    color: #aaaaaa;
+}
+
+.menu-toggle {
+    font-size: 1.4rem;
+    cursor: pointer;
+    color: #555555;
+}
+
+/* ==========================================
+   2. BANNER TOP (SAMA SEPERTI RUJUKAN)
+   ========================================== */
+.hero-banner {
+    width: 100%;
+    height: 350px; /* Saiz banner yang seimbang dengan header */
+    overflow: hidden;
+    display: block;
+    background-color: #fce4ec;
+}
+
+.hero-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+        /* --- NAVIGASI TAJUK --- */
+        .nav-topics {
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            padding: 20px 10px;
+            background-color: #ffffff;
+        }
+
+        .nav-topics a {
+            text-decoration: none;
+           font-family: 'Great Vibes', cursive;
+            font-size: 2.2rem;
+            color: #333333;
+        }
+
+        .nav-topics a.active {
+            color: #e91e63;
+        }
+
+        /* --- FONT TAJUK BERANGKAI ELEGAN (GREAT VIBES) --- */
+.page-main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+.title-line {
+    width: 100%;
+    height: 1px;
+    background-color: #d0d0d0;
+    margin-bottom: 15px;
+}
+
+.sub-title-pink {
+    font-family: Georgia;
+    font-size: 20px; /* Saiz lebih kecil */
+    font-weight: 700;
+    color: #e91e63;
+    margin-bottom: 15px;
+}
+
+.paragraph {
+    font-size: 0.95rem;
+    text-align: justify;
+    margin-bottom: 18px;
+    color: #111111;
+}
+        /* --- SUSUN ATUR UTAMA (2 KOLUM SEBELAH-MENYEBELAH) --- */
+        .section-container {
+            max-width: 950px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        .content-wrapper {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 30px;
+        }
+
+        /* --- KOLUM KIRI (TEKS & GAMBAR) --- */
+        .left-content {
+            flex: 1;
+            max-width: 580px;
+        }
+
+        .paragraph {
+            font-size: 0.95rem;
+            text-align: justify;
+            margin-bottom: 20px;
+            color: #111111;
+        }
+
+        /* DUA GAMBAR DENGAN BUCU MELENGKUNG */
+        /* --- CONTAINER UNTUK DUA GAMBAR --- */
+.gallery-row {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 15px !important;
+    margin: 20px 0 !important;
+    width: 100% !important;
+    justify-content: center !important;
+}
+
+/* --- BINGKAI KAD GAMBAR (DIKUNCI SAIZNYA) --- */
+.gallery-card {
+    width: 140px !important;        /* Kunci lebar gambar */
+    height: 200px !important;       /* Kunci tinggi gambar */
+    max-width: 140px !important;
+    max-height: 200px !important;
+    border-radius: 25px !important; /* Bucu melengkung kemas */
+    overflow: hidden !important;    /* Memotong bahagian gambar berlebihan */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12) !important;
+    flex-shrink: 0 !important;      /* Elak gambar terhimpit */
+    cursor: pointer !important;
+}
+
+/* --- GAMBAR DI DALAM BINGKAI --- */
+.gallery-card img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;    /* Memastikan gambar dipotong cantik tanpa kemek */
+    display: block !important;
+}
+.gallery-card:hover {
+    transform: scale(1.03); /* Gambar timbul sedikit bila kursor lalu */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* --- TETINGKAP POP-UP / MODAL (FULLSCREEN) --- */
+.image-modal {
+    display: none; /* Disorokkan secara lalai */
+    position: fixed;
+    z-index: 99999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.88); /* Latar belakang gelap */
+    backdrop-filter: blur(5px);
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.modal-image-content {
+    max-width: 90%;
+    max-height: 80vh;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.2);
+    animation: zoomAnimation 0.3s ease-out forwards;
+}
+
+#modalCaption {
+    margin-top: 15px;
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-family: 'Lora', 'Georgia', serif;
+    text-align: center;
+}
+
+/* BUTANG TUTUP (X) */
+.close-modal-btn {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #ffffff;
+    font-size: 45px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.2s;
+    user-select: none;
+}
+
+.close-modal-btn:hover {
+    color: #e91e63; /* Bertukar pink apabila ditekan */
+}
+
+/* ANIMASI MENGEMBANG SAAT DIKLIK */
+@keyframes zoomAnimation {
+    from {
+        transform: scale(0.6);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+        /* --- KOLUM KANAN (KAD KUNING PENGELASAN) --- */
+        .yellow-taxonomy-card {
+            width: 270px;
+            min-width: 270px;
+            background-color: #fff8cc; /* Latar Kuning Soft */
+            border-radius: 25px;
+            padding: 25px 20px 30px 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            flex-shrink: 0;
+            box-sizing: border-box;
+        }
+
+        /* Frame Gambar Bulat Dalam Kad */
+        /* --- BINGKAI GAMBAR DALAM KAD (DIBESARKAN) --- */
+.yellow-taxonomy-card .card-img-box {
+    width: 155px !important;       /* Diberikan saiz lebih lebar */
+    height: 155px !important;      /* Diberikan saiz lebih tinggi */
+    background-color: #ffffff !important;
+    border: 4px solid #a8b0b8 !important; /* Bingkai kelabu yang lebih tebal */
+    border-radius: 25px !important;  /* Bucu melengkung proporsional */
+    overflow: hidden !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 10px !important;
+    margin-bottom: 20px !important;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Gambar Bunga di Dalam Bingkai */
+.yellow-taxonomy-card .card-img-box img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important; /* Memastikan bunga tidak terpotong */
+    display: block !important;
+}
+
+        /* Senarai Teks Pengelasan */
+        .yellow-taxonomy-card .taxonomy-info {
+            width: 100%;
+            font-size: 1.05rem;
+            font-family: 'Lora', 'Georgia', serif;
+        }
+
+        .yellow-taxonomy-card .info-row {
+            display: flex;
+            margin-bottom: 8px;
+            align-items: baseline;
+        }
+
+        /* Perkataan Label Pink Bold */
+        .yellow-taxonomy-card .label {
+            width: 45%;
+            font-weight: 800;
+            color: #d81b60; /* Warna Pink Magenta */
+            font-size: 1.08rem;
+        }
+
+        .yellow-taxonomy-card .value {
+            width: 55%;
+            color: #111111;
+        }
+
+        .yellow-taxonomy-card .bullet-list {
+            margin: 5px 0 0 0;
+            padding-left: 28px;
+            color: #111111;
+            list-style-type: disc;
+        }
+
+        .yellow-taxonomy-card .bullet-list li {
+            margin-bottom: 5px;
+            font-size: 1.02rem;
+        }
+    </style>
+</head>
+<body>
+    <header class="wiki-header">
+        <div class="logo-area">
+    <span class="logo-title">Wikipedia</span>
+            <span class="logo-subtitle">Ensiklopedia bebas</span>
+        </div>
+    </header>
+
+    <!-- BANNER TOP BUNGA MATAHARI CORAK CANVA -->
+<div class="hero-banner">
+    <img src="sunflower banner.jpg" alt="Banner Bunga Matahari Canva">
+</div>
+
+    <!-- Menu Atas -->
+    <nav class="nav-topics">
+        <a href="kandungan.html">Kandungan</a>
+        <a href="index.html">Permulaan</a>
+        <a href="anatomi.html">Anatomi Bunga</a>
+        <a href="jenis bunga.html" class="active">Jenis bunga</a>
+        <a href="fungsi.html">Fungsi bunga</a>
+    </nav>
+
+    <!-- Kandungan Utama -->
+    <main class="section-container">
+        
+        <div class="content-wrapper">
+            
+            <!-- KOLUM KIRI: TEKS & DUA GAMBAR -->
+            <div class="left-content">
+                <h1 class="page-main-title">Jenis Bunga</h1>
+            
+                <div class="title-line"></div>
+                <h2 class="sub-title-pink">Bunga Matahari</h2>
+
+                <p class="paragraph">
+                    Bunga matahari (Jawi: <b>بوڠا مالمباري</b> , nama botani: <i>Helianthus annuus</i>) ialah sejenis pokok semusim dalam genus Helianthus keluarga Asteraceae yang berasal dari benua Amerika dengan kepala bunga yang berkuntum besar. Biji benihnya dimakan sebagai makanan ringan atau ditekan menjadi minyak masak. Pokok spesies ini juga ditanam sebagai hiasan. Bunga matahari bunga kebangsaan negara Ukraine.
+                </p>
+                
+                <p class="paragraph">
+                    Pokok tumbuhan ini jenis herba. Batangnya kasar dan berbulu, ia biasa tumbuh setinggi 3 hingga 6 meter. Bunga matahari yang paling tinggi tumbuh sehingga 9.17 m. Sehelai daun pokok berukuran 12–26 sentimeter panjang dan 101–120 sm lebar. Daun batang pokok berbentuk bulat, daun-daun paling besar berdekatan pangkal batang yang berbentuk lebar seperti jantung. Helainya mempunyai tepi bergerigi dan permukaan yang kasar. Daun-daun pokok disusun berselang-seli.
+                </p>
+
+                <!-- DUA GAMBAR DENGAN BUCU MELENGKUNG -->
+                <!-- DUA GAMBAR ARTIKEL -->
+<div class="gallery-row">
+    <div class="gallery-card">
+        <img src="honey butterfly.jpg" alt="Bunga Matahari dan Rama-rama" class="clickable-img">
+    </div>
+    <div class="gallery-card">
+        <img src="honey.jpg" alt="Bunga Matahari dan Lebah" class="clickable-img">
+    </div>
+</div>
+
+<!-- TETINGKAP POP-UP (MODAL LIGHTBOX) -->
+<div id="imageModal" class="image-modal">
+    <span class="close-modal-btn">&times;</span>
+    <img class="modal-image-content" id="modalFullImage">
+    <div id="modalCaption"></div>
+</div>
+
+                <p class="paragraph">
+                    Pokok spesies berbunga dari bulan Jun hingga bulan September. Bunga matahari liar menghasilkan banyak ranting kuntum di habitatnya. Walau bagaimanapun, bunga matahari yang ditanam di ladang sering mempunyai satu kuntum bunga sahaja atas batangnya. Kuntum bunga yang muncul terdiri daripada sejambak anak bunga ceper berkelopak lima dan berwarna perang kemerahan.
+                </p>
+            </div>
+
+            <!-- KOLUM KANAN: KAD KUNING -->
+            <aside class="yellow-taxonomy-card">
+                <!-- Frame Gambar Bunga Matahari -->
+                <div class="card-img-box">
+                    <img src="sunflower.jpg" alt="Ikon Bunga Matahari">
+                </div>
+
+                <!-- Senarai Maklumat Pengelasan -->
+                <div class="taxonomy-info">
+                    <div class="info-row">
+                        <span class="label">Kerajaan:</span>
+                        <span class="value">Plantae</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">Ordo:</span>
+                        <span class="value">Asterales</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">Keluarga:</span>
+                        <span class="value">Asteracea</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">Genus:</span>
+                        <span class="value">Helianthus</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">Spesies:</span>
+                        <span class="value">H.aannus</span>
+                    </div>
+                    
+                    <div class="klad-section">
+                        <span class="label">Klad:</span>
+                        <ul class="bullet-list">
+                            <li>Angiospermae</li>
+                            <li>Eudikotil</li>
+                            <li>Asteridae</li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+
+    </main>
+
+</body>
+</html>
