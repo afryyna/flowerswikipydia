@@ -68,13 +68,13 @@ header.wiki-header {
 }
 
 /* 1. Tukar font "Jenis Bunga" kepada font navigasi */
-.main-title {
-    font-family: 'Great Vibes', cursive; /* Font sama seperti navigasi */
-    font-size: 48px;                     /* Saiz disesuaikan agar jelas */
+.page-main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
     font-weight: normal;
-    color: #2b2b2b;
-    margin: 0 0 10px 0;
+    margin-bottom: 7px;
 }
+
 
 /* 2. Kecilkan saiz font "Bunga Raya" */
 .sub-title {
